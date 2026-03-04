@@ -1,0 +1,11 @@
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\bin\Debug\net10.0\AdobeStockImageAnalyzer.Domain.deps.json
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\bin\Debug\net10.0\AdobeStockImageAnalyzer.Domain.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\bin\Debug\net10.0\AdobeStockImageAnalyzer.Domain.pdb
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\obj\Debug\net10.0\AdobeStockImageAnalyzer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\obj\Debug\net10.0\AdobeStockImageAnalyzer.Domain.AssemblyInfoInputs.cache
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\obj\Debug\net10.0\AdobeStockImageAnalyzer.Domain.AssemblyInfo.cs
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\obj\Debug\net10.0\AdobeStockImageAnalyzer.Domain.csproj.CoreCompileInputs.cache
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\obj\Debug\net10.0\AdobeStockImageAnalyzer.Domain.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\obj\Debug\net10.0\refint\AdobeStockImageAnalyzer.Domain.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\obj\Debug\net10.0\AdobeStockImageAnalyzer.Domain.pdb
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Domain\obj\Debug\net10.0\ref\AdobeStockImageAnalyzer.Domain.dll

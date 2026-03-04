@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AdobeStockImageAnalyzer.Application/AdobeStockImageAnalyzer.Application.csproj" />
+  <Project Path="AdobeStockImageAnalyzer.Domain/AdobeStockImageAnalyzer.Domain.csproj" />
+  <Project Path="AdobeStockImageAnalyzer.Infrastructure/AdobeStockImageAnalyzer.Infrastructure.csproj" />
+  <Project Path="AdobeStockImageAnalyzer.UI/AdobeStockImageAnalyzer.UI.csproj" />
+</Solution>

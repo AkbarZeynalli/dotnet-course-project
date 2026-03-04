@@ -1,0 +1,17 @@
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\bin\Debug\net10.0\AdobeStockImageAnalyzer.Infrastructure.deps.json
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\bin\Debug\net10.0\AdobeStockImageAnalyzer.Infrastructure.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\bin\Debug\net10.0\AdobeStockImageAnalyzer.Infrastructure.pdb
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\bin\Debug\net10.0\AdobeStockImageAnalyzer.Application.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\bin\Debug\net10.0\AdobeStockImageAnalyzer.Domain.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\bin\Debug\net10.0\AdobeStockImageAnalyzer.Domain.pdb
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\bin\Debug\net10.0\AdobeStockImageAnalyzer.Application.pdb
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\obj\Debug\net10.0\AdobeStockImageAnalyzer.Infrastructure.csproj.AssemblyReference.cache
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\obj\Debug\net10.0\AdobeStockImageAnalyzer.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\obj\Debug\net10.0\AdobeStockImageAnalyzer.Infrastructure.AssemblyInfoInputs.cache
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\obj\Debug\net10.0\AdobeStockImageAnalyzer.Infrastructure.AssemblyInfo.cs
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\obj\Debug\net10.0\AdobeStockImageAnalyzer.Infrastructure.csproj.CoreCompileInputs.cache
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\obj\Debug\net10.0\AdobeSto.2B0AE2BC.Up2Date
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\obj\Debug\net10.0\AdobeStockImageAnalyzer.Infrastructure.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\obj\Debug\net10.0\refint\AdobeStockImageAnalyzer.Infrastructure.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\obj\Debug\net10.0\AdobeStockImageAnalyzer.Infrastructure.pdb
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Infrastructure\obj\Debug\net10.0\ref\AdobeStockImageAnalyzer.Infrastructure.dll

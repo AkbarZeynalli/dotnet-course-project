@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <ProjectReference Include="..\AdobeStockImageAnalyzer.Application\AdobeStockImageAnalyzer.Application.csproj" />
+    <ProjectReference Include="..\AdobeStockImageAnalyzer.Domain\AdobeStockImageAnalyzer.Domain.csproj" />
+    <ProjectReference Include="..\AdobeStockImageAnalyzer.Infrastructure\AdobeStockImageAnalyzer.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.9" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="10.0.2" />
+  </ItemGroup>
+
+</Project>

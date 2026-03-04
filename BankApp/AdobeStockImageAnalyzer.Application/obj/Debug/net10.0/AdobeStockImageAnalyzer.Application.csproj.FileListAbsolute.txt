@@ -1,0 +1,15 @@
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\bin\Debug\net10.0\AdobeStockImageAnalyzer.Application.deps.json
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\bin\Debug\net10.0\AdobeStockImageAnalyzer.Application.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\bin\Debug\net10.0\AdobeStockImageAnalyzer.Application.pdb
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\bin\Debug\net10.0\AdobeStockImageAnalyzer.Domain.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\bin\Debug\net10.0\AdobeStockImageAnalyzer.Domain.pdb
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\obj\Debug\net10.0\AdobeStockImageAnalyzer.Application.csproj.AssemblyReference.cache
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\obj\Debug\net10.0\AdobeStockImageAnalyzer.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\obj\Debug\net10.0\AdobeStockImageAnalyzer.Application.AssemblyInfoInputs.cache
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\obj\Debug\net10.0\AdobeStockImageAnalyzer.Application.AssemblyInfo.cs
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\obj\Debug\net10.0\AdobeStockImageAnalyzer.Application.csproj.CoreCompileInputs.cache
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\obj\Debug\net10.0\AdobeSto.C4581FAA.Up2Date
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\obj\Debug\net10.0\AdobeStockImageAnalyzer.Application.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\obj\Debug\net10.0\refint\AdobeStockImageAnalyzer.Application.dll
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\obj\Debug\net10.0\AdobeStockImageAnalyzer.Application.pdb
+D:\dotnet-course-project\BankApp\AdobeStockImageAnalyzer.Application\obj\Debug\net10.0\ref\AdobeStockImageAnalyzer.Application.dll
